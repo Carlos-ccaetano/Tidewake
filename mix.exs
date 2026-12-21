@@ -87,6 +87,9 @@ defmodule Tidewake.MixProject do
        override: true},
       {:oban, "~> 2.23"},
       {:req, "~> 0.7.2"},
+      # Security floors for HTTP/2 dependencies (Mint/HPAX CVEs reported by Hex).
+      {:mint, "~> 1.12.1"},
+      {:hpax, "~> 1.1.1"},
       {:credo, "~> 1.7.19", only: [:dev, :test], runtime: false},
       {:sobelow, "~> 0.19.0", only: [:dev, :test], runtime: false}
     ]
