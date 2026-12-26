@@ -91,7 +91,7 @@ defmodule Tidewake.MixProject do
       {:mint, "~> 1.12.1"},
       {:hpax, "~> 1.1.1"},
       {:credo, "~> 1.7.19", only: [:dev, :test], runtime: false},
-      {:sobelow, "~> 0.19.0", only: [:dev, :test], runtime: false}
+      {:sobelow, "~> 0.20.0", only: [:dev, :test], runtime: false}
     ]
   end
 
